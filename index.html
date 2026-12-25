@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zhaoyi An’s research on sign language translation and generation, multimodal learning, and human-centered AI.">
+  <meta name="robots" content="noindex">
+  <title>Zhaoyi An · Computer Vision &amp; Language</title>
+  <link rel="icon" href="./assets/peaks.svg" type="image/svg+xml">
+  <script src="./assets/theme.js"></script>
+  <link rel="preload" href="./assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="preload" href="./assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin="">
+  <link rel="stylesheet" href="./assets/style.css">
+  <script defer="" src="./assets/site.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead wrap">
+    <a class="name" href="./"><img src="./assets/peaks.svg" alt="" width="50" height="34">Zhaoyi An</a>
+    <nav aria-label="Main">
+        <a href="./" aria-current="page">Home</a>
+        <a href="./experience/">Experience</a>
+        <a href="./blog/">Blog</a>
+        <a href="./miscellaneous/">Miscellaneous</a>
+    </nav>
+    <button id="theme" type="button" aria-label="Toggle color theme" hidden=""><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#moon"></use></svg><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#sun"></use></svg></button>
+  </header>
+
+  <main class="wrap" id="main">
+    <section class="intro" aria-labelledby="about">
+      <figure class="portrait">
+        <img src="assets/profile.png" width="512" height="512" alt="Zhaoyi An seated in a lecture hall">
+      </figure>
+      <div>
+        <h1 id="about">About Me</h1>
+        <p>I’m <strong>Zhaoyi An</strong>, a second-year PhD student based in Tokyo. My research focuses on multimodal learning, with a recent emphasis on sign language.</p>
+        <p>I believe that understanding people’s needs and how they interact with technology will become increasingly important in the near future. Feel free to reach out about potential collaborations, opportunities in industry, or anything else!</p>
+        <div class="links">
+          <a href="mailto:an.z.b041@m.isct.ac.jp"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#mail"></use></svg> Email</a>
+          <a href="https://scholar.google.com/citations?user=Tgnv_NsAAAAJ"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#scholar"></use></svg> Google Scholar</a>
+          <a href="https://www.linkedin.com/in/zhaoyi-an-809655343/"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#linkedin"></use></svg> LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="research" aria-labelledby="interests">
+      <h2 id="interests">Research Interests</h2>
+      <ul>
+        <li><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#hand"></use></svg><div><h3>Sign Language</h3><p>Translation, generation, benchmarks</p></div></li>
+        <li><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#multimodal"></use></svg><div><h3>Multimodal Learning</h3><p>Vision foundation model, VLM, diffusion</p></div></li>
+        <li><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#human-ai"></use></svg><div><h3>Human-Centered AI</h3><p hidden=""></p></div></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="publications">
+      <div class="section-head">
+        <h2 id="publications">Selected Publications</h2>
+        <button hidden="" type="button" data-density="" aria-pressed="false" aria-controls="papers"><span>Hide summaries</span></button>
+      </div>
+      <div class="papers" id="papers">
+        <article class="paper" id="signflip">
+          <div class="venue">EMNLP 2026<span>Findings</span></div>
+          <div>
+            <h3><a href="https://aclanthology.org/2026.findings-emnlp.828/">SignFLIP: A Unified Model for Sign Language Translation and Generation via Stage-wise Alignment at Scale</a></h3>
+            <p class="authors"><strong>Zhaoyi An</strong><sup>*</sup>, Sihan Tan<sup>*</sup>, Youngbae Hwang, Kazuhiro Nakadai, Rei Kawakami</p>
+            <p class="summary">We found that representations transfer between translation and generation in a unified sign language model. A sign the model needs to distinguish during translation may also be one it needs to produce during generation.</p>
+            <div class="links">
+              <a href="https://aclanthology.org/2026.findings-emnlp.828.pdf" aria-label="PDF for SignFLIP"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#paper"></use></svg> PDF</a>
+              <a href="https://aclanthology.org/2026.findings-emnlp.828/" data-cite="cite-signflip" aria-label="BibTeX for SignFLIP"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#quotes"></use></svg> BibTeX</a>
+            </div>
+          </div>
+          <dialog id="cite-signflip" aria-labelledby="label-signflip">
+            <form method="dialog">
+              <div class="section-head">
+                <h3 id="label-signflip">BibTeX · SignFLIP</h3>
+                <button aria-label="Close citation"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#close"></use></svg></button>
+              </div>
+              <pre id="bib-signflip">@inproceedings{an2026signflip,
+  author = {An, Zhaoyi and Tan, Sihan and Hwang, Youngbae and Nakadai, Kazuhiro and Kawakami, Rei},
+  title = {{SignFLIP}: A Unified Model for Sign Language Translation and Generation via Stage-wise Alignment at Scale},
+  booktitle = {Findings of the Association for Computational Linguistics: EMNLP 2026},
+  year = {2026},
+  pages = {17562--17576},
+  doi = {10.18653/2026.findings-emnlp.828}
+}</pre>
+              <button type="button" data-copy="bib-signflip" hidden=""><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#copy"></use></svg> <span aria-live="polite">Copy citation</span></button>
+            </form>
+          </dialog>
+        </article>
+
+        <article class="paper" id="teach-me-sign">
+          <div class="venue">ICIP 2025</div>
+          <div>
+            <h3><a href="https://doi.org/10.1109/ICIP55913.2025.11084322">Teach Me Sign: Stepwise Prompting LLM for Sign Language Production</a></h3>
+            <p class="authors"><strong>Zhaoyi An</strong>, Rei Kawakami</p>
+            <p class="summary">We proposed a stepwise prompting paradigm that helps a language model adapt written sentences to the grammar of sign language.</p>
+            <div class="links">
+              <a href="https://arxiv.org/pdf/2507.10972" aria-label="PDF for Teach Me Sign"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#paper"></use></svg> PDF</a>
+              <a href="https://doi.org/10.1109/ICIP55913.2025.11084322" data-cite="cite-teach-me-sign" aria-label="BibTeX for Teach Me Sign"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#quotes"></use></svg> BibTeX</a>
+            </div>
+          </div>
+          <dialog id="cite-teach-me-sign" aria-labelledby="label-teach-me-sign">
+            <form method="dialog">
+              <div class="section-head">
+                <h3 id="label-teach-me-sign">BibTeX · Teach Me Sign</h3>
+                <button aria-label="Close citation"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#close"></use></svg></button>
+              </div>
+              <pre id="bib-teach-me-sign">@inproceedings{an2025teach,
+  author = {An, Zhaoyi and Kawakami, Rei},
+  title = {Teach Me Sign: Stepwise Prompting {LLM} for Sign Language Production},
+  booktitle = {2025 IEEE International Conference on Image Processing (ICIP)},
+  year = {2025},
+  pages = {439--444},
+  doi = {10.1109/ICIP55913.2025.11084322}
+}</pre>
+              <button type="button" data-copy="bib-teach-me-sign" hidden=""><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#copy"></use></svg> <span aria-live="polite">Copy citation</span></button>
+            </form>
+          </dialog>
+        </article>
+      </div>
+      <small class="contribution">* Equal contribution</small>
+    </section>
+
+    <details class="other-publications" id="other-publications">
+      <summary>
+        <h2>Other Publications
+          <span>3 papers</span>
+          <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#chevron"></use></svg>
+        </h2>
+      </summary>
+      <div class="papers">
+        <article class="paper" id="geometry-meets-light">
+          <div class="venue">AAAI 2026</div>
+          <div>
+            <h3><a href="https://ojs.aaai.org/index.php/AAAI/article/view/37887">Geometry Meets Light: Leveraging Geometric Priors for Universal Photometric Stereo Under Limited Multi-Illumination Cues</a></h3>
+            <p class="authors">King-Man Tam, Satoshi Ikehata, Yuta Asano, <strong>Zhaoyi An</strong>, Rei Kawakami</p>
+            <p class="summary" hidden=""></p>
+            <div class="links">
+              <a href="https://ojs.aaai.org/index.php/AAAI/article/download/37887/41849" aria-label="PDF for Geometry Meets Light"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#paper"></use></svg> PDF</a>
+              <a href="https://github.com/marcotam2002/geounips"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#github"></use></svg> Code</a>
+              <a href="https://ojs.aaai.org/index.php/AAAI/article/view/37887" data-cite="cite-geometry-meets-light" aria-label="BibTeX for Geometry Meets Light"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#quotes"></use></svg> BibTeX</a>
+            </div>
+          </div>
+          <dialog id="cite-geometry-meets-light" aria-labelledby="label-geometry-meets-light">
+            <form method="dialog">
+              <div class="section-head">
+                <h3 id="label-geometry-meets-light">BibTeX · Geometry Meets Light</h3>
+                <button aria-label="Close citation"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#close"></use></svg></button>
+              </div>
+              <pre id="bib-geometry-meets-light">@article{tam2026geometry,
+  author = {Tam, King-Man and Ikehata, Satoshi and Asano, Yuta and An, Zhaoyi and Kawakami, Rei},
+  title = {Geometry Meets Light: Leveraging Geometric Priors for Universal Photometric Stereo Under Limited Multi-Illumination Cues},
+  journal = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year = {2026},
+  volume = {40},
+  number = {11},
+  pages = {9287--9295},
+  doi = {10.1609/aaai.v40i11.37887}
+}</pre>
+              <button type="button" data-copy="bib-geometry-meets-light" hidden=""><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#copy"></use></svg> <span aria-live="polite">Copy citation</span></button>
+            </form>
+          </dialog>
+        </article>
+
+        <article class="paper" id="sign-language-review">
+          <div class="venue">Advanced Robotics<span>2024</span></div>
+          <div>
+            <h3><a href="https://doi.org/10.1080/01691864.2024.2442721">A review of deep learning-based approaches to sign language processing</a></h3>
+            <p class="authors">Sihan Tan<sup>*</sup>, Nabeela Khan<sup>*</sup>, <strong>Zhaoyi An</strong><sup>*</sup>, Yoshitaka Ando, Rei Kawakami, Kazuhiro Nakadai</p>
+            <div class="links">
+              <a href="https://doi.org/10.1080/01691864.2024.2442721" aria-label="DOI for the sign language review"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#external"></use></svg> DOI</a>
+              <a href="https://doi.org/10.1080/01691864.2024.2442721" data-cite="cite-sign-language-review" aria-label="BibTeX for the sign language review"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#quotes"></use></svg> BibTeX</a>
+            </div>
+          </div>
+          <dialog id="cite-sign-language-review" aria-labelledby="label-sign-language-review">
+            <form method="dialog">
+              <div class="section-head">
+                <h3 id="label-sign-language-review">BibTeX · Sign language review</h3>
+                <button aria-label="Close citation"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#close"></use></svg></button>
+              </div>
+              <pre id="bib-sign-language-review">@article{tan2024review,
+  author = {Tan, Sihan and Khan, Nabeela and An, Zhaoyi and Ando, Yoshitaka and Kawakami, Rei and Nakadai, Kazuhiro},
+  title = {A review of deep learning-based approaches to sign language processing},
+  journal = {Advanced Robotics},
+  year = {2024},
+  volume = {38},
+  number = {23},
+  pages = {1649--1667},
+  doi = {10.1080/01691864.2024.2442721}
+}</pre>
+              <button type="button" data-copy="bib-sign-language-review" hidden=""><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#copy"></use></svg> <span aria-live="polite">Copy citation</span></button>
+            </form>
+          </dialog>
+        </article>
+
+        <article class="paper" id="mutual-retinex">
+          <div class="venue">IEEE TETCI<span>2024</span></div>
+          <div>
+            <h3><a href="https://doi.org/10.1109/TETCI.2024.3369321">Mutual Retinex: Combining Transformer and CNN for Image Enhancement</a></h3>
+            <p class="authors">Kui Jiang, Qiong Wang, <strong>Zhaoyi An</strong>, Zheng Wang, Cong Zhang, Chia-Wen Lin</p>
+            <div class="links">
+              <a href="https://doi.org/10.1109/TETCI.2024.3369321" aria-label="DOI for Mutual Retinex"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#external"></use></svg> DOI</a>
+              <a href="https://doi.org/10.1109/TETCI.2024.3369321" data-cite="cite-mutual-retinex" aria-label="BibTeX for Mutual Retinex"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#quotes"></use></svg> BibTeX</a>
+            </div>
+          </div>
+          <dialog id="cite-mutual-retinex" aria-labelledby="label-mutual-retinex">
+            <form method="dialog">
+              <div class="section-head">
+                <h3 id="label-mutual-retinex">BibTeX · Mutual Retinex</h3>
+                <button aria-label="Close citation"><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#close"></use></svg></button>
+              </div>
+              <pre id="bib-mutual-retinex">@article{jiang2024mutual,
+  author = {Jiang, Kui and Wang, Qiong and An, Zhaoyi and Wang, Zheng and Zhang, Cong and Lin, Chia-Wen},
+  title = {Mutual {Retinex}: Combining Transformer and {CNN} for Image Enhancement},
+  journal = {IEEE Transactions on Emerging Topics in Computational Intelligence},
+  year = {2024},
+  volume = {8},
+  number = {3},
+  pages = {2240--2252},
+  doi = {10.1109/TETCI.2024.3369321}
+}</pre>
+              <button type="button" data-copy="bib-mutual-retinex" hidden=""><svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#copy"></use></svg> <span aria-live="polite">Copy citation</span></button>
+            </form>
+          </dialog>
+        </article>
+      </div>
+      <small class="contribution">* Equal contribution</small>
+    </details>
+  </main>
+
+  <footer class="wrap">
+    <span>© Zhaoyi An</span>
+    <a href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="./assets/icons.svg#right"></use></svg></a>
+  </footer>
+
+
+
+</body></html>
